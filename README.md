@@ -4,7 +4,7 @@ My solutions to SQL problems from LeetCode "SQL 50" study plan.
 
 **Dialect:** PostgreSQL
 
-## Progress: 11 / 50
+## Progress: 14 / 50
 
 | # | Problem | Difficulty | Topic |
 |---|---------|------------|-------|
@@ -19,5 +19,8 @@ My solutions to SQL problems from LeetCode "SQL 50" study plan.
 | 197 | Rising Temperature | Easy | Self-join, dates |
 | 1661 | Average Time of Process per Machine | Easy | Self-join, AVG, ROUND |
 | 577 | Employee Bonus | Easy | LEFT JOIN, NULL handling |
+| 1280 | Students and Examinations | Easy | CROSS JOIN, LEFT JOIN, COUNT |
+| 570 | Managers with at Least 5 Direct Reports | Medium | Subquery, IN, HAVING |
+| 1934 | Confirmation Rate | Medium | CASE WHEN, AVG as rate |
 
 Each solution file contains a short explanation of the approach.
