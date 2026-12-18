@@ -4,7 +4,7 @@ My solutions to SQL problems from LeetCode "SQL 50" study plan.
 
 **Dialect:** PostgreSQL
 
-## Progress: 14 / 50
+## Progress: 17 / 50
 
 | # | Problem | Difficulty | Topic |
 |---|---------|------------|-------|
@@ -22,5 +22,8 @@ My solutions to SQL problems from LeetCode "SQL 50" study plan.
 | 1280 | Students and Examinations | Easy | CROSS JOIN, LEFT JOIN, COUNT |
 | 570 | Managers with at Least 5 Direct Reports | Medium | Subquery, IN, HAVING |
 | 1934 | Confirmation Rate | Medium | CASE WHEN, AVG as rate |
+| 620 | Not Boring Movies | Easy | WHERE, modulo, ORDER BY DESC |
+| 1251 | Average Selling Price | Easy | Weighted average, NULLIF, COALESCE |
+| 1075 | Project Employees I | Easy | AVG, ROUND, GROUP BY |
 
 Each solution file contains a short explanation of the approach.
