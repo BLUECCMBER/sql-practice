@@ -4,7 +4,7 @@ My solutions to SQL problems from LeetCode "SQL 50" study plan.
 
 **Dialect:** PostgreSQL
 
-## Progress: 20 / 50
+## Progress: 23 / 50
 
 | # | Problem | Difficulty | Topic |
 |---|---------|------------|-------|
@@ -28,5 +28,8 @@ My solutions to SQL problems from LeetCode "SQL 50" study plan.
 | 1633 | Percentage of Users Attended a Contest | Easy | Scalar subquery, percentage |
 | 1211 | Queries Quality and Percentage | Easy | AVG, CASE WHEN as rate |
 | 1193 | Monthly Transactions I | Medium | TO_CHAR, SUM + CASE |
+| 1174 | Immediate Food Delivery II | Medium | Subquery + MIN, multi-column IN |
+| 550 | Game Play Analysis IV | Medium | Multi-column IN, date shift, COUNT(DISTINCT) |
+| 2356 | Number of Unique Subjects Taught by Each Teacher | Easy | COUNT(DISTINCT) |
 
 Each solution file contains a short explanation of the approach.
