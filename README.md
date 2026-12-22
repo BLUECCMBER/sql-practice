@@ -4,7 +4,7 @@ My solutions to SQL problems from LeetCode "SQL 50" study plan.
 
 **Dialect:** PostgreSQL
 
-## Progress: 23 / 50
+## Progress: 26 / 50
 
 | # | Problem | Difficulty | Topic |
 |---|---------|------------|-------|
@@ -31,5 +31,8 @@ My solutions to SQL problems from LeetCode "SQL 50" study plan.
 | 1174 | Immediate Food Delivery II | Medium | Subquery + MIN, multi-column IN |
 | 550 | Game Play Analysis IV | Medium | Multi-column IN, date shift, COUNT(DISTINCT) |
 | 2356 | Number of Unique Subjects Taught by Each Teacher | Easy | COUNT(DISTINCT) |
+| 1141 | User Activity for the Past 30 Days I | Easy | Date range, COUNT(DISTINCT) |
+| 1070 | Product Sales Analysis III | Medium | Subquery + MIN, multi-column IN |
+| 596 | Classes With at Least 5 Students | Easy | GROUP BY, HAVING |
 
 Each solution file contains a short explanation of the approach.
