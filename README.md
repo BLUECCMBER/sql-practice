@@ -4,7 +4,7 @@ My solutions to SQL problems from LeetCode "SQL 50" study plan.
 
 **Dialect:** PostgreSQL
 
-## Progress: 26 / 50
+## Progress: 29 / 50
 
 | # | Problem | Difficulty | Topic |
 |---|---------|------------|-------|
@@ -34,5 +34,8 @@ My solutions to SQL problems from LeetCode "SQL 50" study plan.
 | 1141 | User Activity for the Past 30 Days I | Easy | Date range, COUNT(DISTINCT) |
 | 1070 | Product Sales Analysis III | Medium | Subquery + MIN, multi-column IN |
 | 596 | Classes With at Least 5 Students | Easy | GROUP BY, HAVING |
+| 1729 | Find Followers Count | Easy | GROUP BY, COUNT |
+| 619 | Biggest Single Number | Easy | Subquery in FROM, MAX on empty = NULL |
+| 1045 | Customers Who Bought All Products | Medium | HAVING + scalar subquery |
 
 Each solution file contains a short explanation of the approach.
