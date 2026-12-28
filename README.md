@@ -4,7 +4,7 @@ My solutions to SQL problems from LeetCode "SQL 50" study plan.
 
 **Dialect:** PostgreSQL
 
-## Progress: 29 / 50
+## Progress: 32 / 50
 
 | # | Problem | Difficulty | Topic |
 |---|---------|------------|-------|
@@ -37,5 +37,8 @@ My solutions to SQL problems from LeetCode "SQL 50" study plan.
 | 1729 | Find Followers Count | Easy | GROUP BY, COUNT |
 | 619 | Biggest Single Number | Easy | Subquery in FROM, MAX on empty = NULL |
 | 1045 | Customers Who Bought All Products | Medium | HAVING + scalar subquery |
+| 610 | Triangle Judgement | Easy | CASE WHEN |
+| 1731 | The Number of Employees Which Report to Each Employee | Easy | Self-join, GROUP BY, AVG |
+| 1789 | Primary Department for Each Employee | Easy | UNION, subquery with IN |
 
 Each solution file contains a short explanation of the approach.
