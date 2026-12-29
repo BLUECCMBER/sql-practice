@@ -4,7 +4,7 @@ My solutions to SQL problems from LeetCode "SQL 50" study plan.
 
 **Dialect:** PostgreSQL
 
-## Progress: 32 / 50
+## Progress: 35 / 50
 
 | # | Problem | Difficulty | Topic |
 |---|---------|------------|-------|
@@ -40,5 +40,8 @@ My solutions to SQL problems from LeetCode "SQL 50" study plan.
 | 610 | Triangle Judgement | Easy | CASE WHEN |
 | 1731 | The Number of Employees Which Report to Each Employee | Easy | Self-join, GROUP BY, AVG |
 | 1789 | Primary Department for Each Employee | Easy | UNION, subquery with IN |
+| 1907 | Count Salary Categories | Medium | UNION ALL, constant column |
+| 180 | Consecutive Numbers | Medium | Self-join x3 |
+| 1164 | Product Price at a Given Date | Medium | MAX + IN, NOT IN, UNION |
 
 Each solution file contains a short explanation of the approach.
