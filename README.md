@@ -4,7 +4,7 @@ My solutions to SQL problems from LeetCode "SQL 50" study plan.
 
 **Dialect:** PostgreSQL
 
-## Progress: 35 / 50
+## Progress: 38 / 50
 
 | # | Problem | Difficulty | Topic |
 |---|---------|------------|-------|
@@ -43,5 +43,8 @@ My solutions to SQL problems from LeetCode "SQL 50" study plan.
 | 1907 | Count Salary Categories | Medium | UNION ALL, constant column |
 | 180 | Consecutive Numbers | Medium | Self-join x3 |
 | 1164 | Product Price at a Given Date | Medium | MAX + IN, NOT IN, UNION |
+| 1204 | Last Person to Fit in the Bus | Medium | Window function SUM() OVER |
+| 1978 | Employees Whose Manager Left the Company | Easy | Anti-join with NOT IN |
+| 626 | Exchange Seats | Medium | CASE with computed values, scalar subquery |
 
 Each solution file contains a short explanation of the approach.
